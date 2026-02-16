@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Beautiful Raushani ❤️</title>
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  color:white;
+  text-align:center;
+  overflow:hidden;
+  transition:1s;
+  cursor: pointer;
+}
+
+.page{
+  display:none;
+  height:100vh;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+.overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+}
+
+.content{
+  position:relative;
+  z-index:2;
+  padding-top:120px;
+}
+
+h1{
+  font-size:38px;
+  animation:glow 2s infinite alternate;
+}
+
+p{
+  font-size:22px;
+  line-height:1.6;
+}
+
+@keyframes glow{
+  from{ text-shadow:0 0 10px pink;}
+  to{ text-shadow:0 0 25px red;}
+}
+
+button{
+  padding:12px 25px;
+  font-size:18px;
+  border:none;
+  border-radius:25px;
+  background:#ff4d6d;
+  color:white;
+  cursor:pointer;
+  margin-top:30px;
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+  background:#ff1e4d;
+}
+
+.heart{
+  position:fixed;
+  bottom:0;
+  font-size:20px;
+  animation:floatUp 4s linear infinite;
+}
+
+@keyframes floatUp{
+  0%{transform:translateY(0);opacity:1;}
+  100%{transform:translateY(-800px);opacity:0;}
+}
+
+.sparkle{
+  position:absolute;
+  font-size:25px;
+  pointer-events:none;
+  animation:sparkleAnim 0.8s forwards;
+}
+
+@keyframes sparkleAnim{
+  0%{opacity:1; transform:scale(1);}
+  100%{opacity:0; transform:scale(2);}
+}
+</style>
+</head>
+<body>
+
+<!-- Pages -->
+<div class="page" id="page1" style="display:block; background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Hi Raushani Priya ❤️</h1>
+    <p>I made something very special just for you...</p>
+    <button onclick="nextPage(1)">Click Here</button>
+  </div>
+</div>
+
+<div class="page" id="page2" style="background-image:url('https://images.unsplash.com/photo-1518199266791-5375a83190b7');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Your Smile 😍</h1>
+    <p>Your smile lights up my world even on the darkest days ✨</p>
+    <button onclick="nextPage(2)">Next</button>
+  </div>
+</div>
+
+<div class="page" id="page3" style="background-image:url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Your Eyes 💕</h1>
+    <p>Every time I look into your eyes, I see my future, my peace, my happiness 💖</p>
+    <button onclick="nextPage(3)">Next</button>
+  </div>
+</div>
+
+<div class="page" id="page4" style="background-image:url('https://images.unsplash.com/photo-1492724441997-5dc865305da7');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Your Heart ❤️</h1>
+    <p>Your heart is the most beautiful thing I have ever known, and I promise to treasure it forever 💗</p>
+    <button onclick="nextPage(4)">Next</button>
+  </div>
+</div>
+
+<div class="page" id="page5" style="background-image:url('https://images.unsplash.com/photo-1505685296765-3a2736de412f');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Confession 😌</h1>
+    <p>I may not say it often, but every heartbeat whispers your name 🌙</p>
+    <button onclick="nextPage(5)">Next</button>
+  </div>
+</div>
+
+<div class="page" id="page6" style="background-image:url('https://images.unsplash.com/photo-1508610048659-a06b669e7f8f');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Togetherness 💞</h1>
+    <p>Life feels complete when you are with me… Everything else just fades away</p>
+    <button onclick="nextPage(6)">Next</button>
+  </div>
+</div>
+
+<div class="page" id="page7" style="background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Appreciation 🌸</h1>
+    <p>Thank you for being you, for your laughter, your kindness, and your love 💖</p>
+    <button onclick="nextPage(7)">Next</button>
+  </div>
+</div>
+
+<div class="page" id="page8" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Fun & Teasing 😏</h1>
+    <p>Sometimes I wonder, how did I get so lucky to have YOU? 💕</p>
+    <button onclick="nextPage(8)">Next</button>
+  </div>
+</div>
+
+<div class="page" id="page9" style="background-image:url('https://images.unsplash.com/photo-1505685296765-3a2736de412f');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Promise 💍</h1>
+    <p>I promise to always be by your side, to make you smile, hold you tight, and love you endlessly</p>
+    <button onclick="nextPage(9)">Final Surprise</button>
+  </div>
+</div>
+
+<div class="page" id="page10" style="background-image:url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2');">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>I LOVE YOU RAUSHANI PRIYA 💖</h1>
+    <p>You are my happiness, my peace, my forever 💞<br>— Satyam Tiwari</p>
+  </div>
+</div>
+
+<script>
+// Next Page Function
+function nextPage(current){
+  document.getElementById("page"+current).style.display="none";
+  document.getElementById("page"+(current+1)).style.display="block";
+  if(current==9){ startHearts(); }
+}
+
+// Floating hearts for last page
+function startHearts(){
+  setInterval(()=>{
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*window.innerWidth+"px";
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),4000);
+  },300);
+}
+
+// Tap animation (sparkles or hearts)
+document.body.addEventListener('click', function(e){
+  let sparkle = document.createElement('div');
+  sparkle.className = 'sparkle';
+  sparkle.style.left = e.clientX + 'px';
+  sparkle.style.top = e.clientY + 'px';
+  sparkle.innerHTML = '💖';
+  document.body.appendChild(sparkle);
+  setTimeout(()=>sparkle.remove(),800);
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
